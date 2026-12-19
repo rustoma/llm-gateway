@@ -12,7 +12,7 @@ Work top to bottom; each part ends with something that works.
 | 5. Streaming and shutdown | GW-021 … GW-025 | llm-gateway | Streaming answers, timeouts, graceful shutdown |
 | 6. First mobile app | APP-019 … APP-026 | pawcite | Questions asked from your phone, end to end |
 | 7. Ship gateway v0.1 | GW-026 … GW-028 | llm-gateway | Docker image, compose with a free fake model, v0.1.0 |
-| 8. Answers you can see | APP-027 … APP-037 | pawcite | Animated answer cards in Polish or English, a food checker, streamed blocks |
+| 8. Answers you can see | APP-027 … APP-037, with APP-043 after APP-030 | pawcite | Animated answer cards in Polish or English, a food checker, streamed blocks |
 | 9. Sources and evidence cards | APP-038 … APP-042 | pawcite | A sources policy, guardrails and your first evidence cards |
 
 ## After part 9
